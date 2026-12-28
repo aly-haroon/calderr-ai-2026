@@ -7,7 +7,7 @@ from langchain_core.prompts import ChatPromptTemplate
 import streamlit as st
 
 load_dotenv()
-print(os.getenv("GROQ_API_KEY"))
+
 # ── PYDANTIC MODELS ────────────────────────────────────────────
 
 class ResearchSubtopic(BaseModel):
@@ -190,8 +190,7 @@ def main():
         status_text.text("✅ Research complete!")
 
         # Display Report
-        st.markdo
-        wn("---")
+        st.markdown("---")
         st.header(f"📄 {report.title}")
 
         # Summary
